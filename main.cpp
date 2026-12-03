@@ -8,24 +8,6 @@ void arithmetic_sum() {
     (void)total;
 }
 
-void greatest_divisor() {
-    int a = 48, b = 18;
-    while (b != 0) {
-        int t = a % b;
-        a = b;
-        b = t;
-    }
-    (void)a;
-}
-
-void alternate_sum() {
-    int acc = 0;
-    for (int i = 1; i <= 12; ++i) {
-        if (i % 2 == 0) acc += i; else acc -= i;
-    }
-    (void)acc;
-}
-
 void fibonacci_sum() {
     int f0 = 0, f1 = 1;
     int acc = 0;
@@ -39,15 +21,13 @@ void fibonacci_sum() {
 }
 
 extern "C" int hidden_thorn();
-extern "C" void bright_orbit();
-extern "C" void mellow_hollow();
+extern "C" void still_maple();
+extern "C" void noble_willow();
 
 int main() {
     arithmetic_sum();
-    greatest_divisor();
-    alternate_sum();
     fibonacci_sum();
-    bright_orbit();
-    mellow_hollow();
+    still_maple();
+    noble_willow();
     return hidden_thorn();
 }
