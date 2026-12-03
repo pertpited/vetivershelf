@@ -8,26 +8,17 @@ void arithmetic_sum() {
     (void)total;
 }
 
-void fibonacci_sum() {
-    int f0 = 0, f1 = 1;
-    int acc = 0;
-    for (int i = 0; i < 10; ++i) {
-        acc += f0;
-        int next = f0 + f1;
-        f0 = f1;
-        f1 = next;
-    }
-    (void)acc;
-}
-
 extern "C" int hidden_thorn();
-extern "C" void still_maple();
-extern "C" void noble_willow();
+extern "C" void vivid_canyon();
+extern "C" void amber_quartz();
+extern "C" void serene_prism();
+extern "C" void calm_bridge();
 
 int main() {
     arithmetic_sum();
-    fibonacci_sum();
-    still_maple();
-    noble_willow();
+    vivid_canyon();
+    amber_quartz();
+    serene_prism();
+    calm_bridge();
     return hidden_thorn();
 }
